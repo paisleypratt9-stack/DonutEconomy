@@ -1,0 +1,29 @@
+name: DonutEconomy
+main: com.zaylon.donut.economy.DonutEconomy
+version: ${version}
+author: Zaylon
+api-version: '1.21.5'
+softdepend: [Skript]
+description: Money, shards, shop, sell, pay, eco
+commands:
+  shop:
+    description: Open the shop
+  sell:
+    description: Sell items
+  bal:
+    description: Show a money balance
+    aliases: [balance, money]
+    usage: /bal [player]
+  shards:
+    description: Show shards
+    usage: /shards [player]
+  pay:
+    description: Pay a player
+    usage: /pay <player> <amount>
+  eco:
+    description: Change balances
+    usage: "/eco <give|take|set> <player> <amount> [money|shards]  (amount can be 10k, 1m...)"
+    permission: shop.admin
+permissions:
+  shop.admin:
+    default: op
